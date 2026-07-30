@@ -1,0 +1,4 @@
+interface:
+  display_name: "盘古"
+  short_description: "持续审计全球标准变化并升级达尔文评估体系的元治理助手"
+  default_prompt: "Use $pangu-skill to audit Darwin’s evaluation framework against current standards and propose a reviewable update."
